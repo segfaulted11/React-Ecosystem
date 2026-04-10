@@ -1,0 +1,59 @@
+{
+  "currency": "BDT",
+  "gym_name": "Your Gym Name",
+  "pricing_plans": [
+    {
+      "id": "basic",
+      "name": "Basic Plan",
+      "duration": "1 Month",
+      "price": 1500,
+      "billing_cycle": "monthly",
+      "popular": false,
+      "description": "Essential gym access for beginners.",
+      "features": [
+        "Access to all gym equipment,",
+        "Locker facility,",
+        "Free drinking water,"
+      ],
+      "limitations": [
+        "No personal trainer",
+        "No group classes"
+      ]
+    },
+    {
+      "id": "standard",
+      "name": "Standard Plan",
+      "duration": "1 Month",
+      "price": 2500,
+      "billing_cycle": "monthly",
+      "popular": true,
+      "description": "Balanced plan with classes and extra support.",
+      "features": [
+        "Access to all gym equipment,",
+        "Group classes (Yoga, Zumba),",
+        "Locker facility",
+        "Basic diet consultation"
+      ],
+      "limitations": [
+        "Limited personal trainer access"
+      ]
+    },
+    {
+      "id": "premium",
+      "name": "Premium Plan",
+      "duration": "1 Month",
+      "price": 4000,
+      "billing_cycle": "monthly",
+      "popular": false,
+      "description": "All-inclusive plan for maximum results.",
+      "features": [
+        "24/7 gym access,",
+        "Unlimited personal training,",
+        "All group classes included,",
+        "Diet & nutrition plan,",
+        "Priority support"
+      ],
+      "limitations": []
+    }
+  ]
+}
