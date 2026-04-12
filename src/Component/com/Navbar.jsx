@@ -28,6 +28,7 @@ const navigationData = [
     "path": "/contact"
   }
 ]
+
 const links = navigationData.map(route => <li className="md:mr-10 px-5 py-2 hover:bg-white hover:text-black" key={route.id}><a href={route.path}>{route.name}</a></li>)
 
 const Navbar = () => {

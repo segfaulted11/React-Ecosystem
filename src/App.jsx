@@ -15,6 +15,7 @@ function App() {
 
 <Suspense fallback={<span className="loading loading-spinner loading-xl"></span>
 }>
+    <br />
 <Pricing pricingJSONProps={pricingJSON}></Pricing>
 </Suspense>
 
